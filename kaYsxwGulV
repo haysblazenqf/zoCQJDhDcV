@@ -1,0 +1,16 @@
+import random
+
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+random_name = random.choice(names)
+
+ages = [18, 25, 30, 35, 40]
+random_age = random.choice(ages)
+
+if random_age < 18:
+    print(f"{random_name} is underage.")
+elif random_age >= 18 and random_age < 30:
+    print(f"{random_name} is a young adult.")
+elif random_age >= 30 and random_age < 40:
+    print(f"{random_name} is in their prime.")
+else:
+    print(f"{random_name} is getting older.")
